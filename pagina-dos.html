@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ejercicio Dos</title>
+    <!-- Hoja de estilos -->
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+  <body>
+    <p>Puedes llevar hasta 10 sticker en total</p>
+
+    <div class="contenedor">
+      <div class="sticker">
+        <img src="./assets/img/mago-oscuro.jpg" alt="Sticker Mago Oscuro" />
+        <input type="number" id="c1" min="0" max="10" value="0" />
+      </div>
+
+      <div class="sticker">
+        <img
+          src="./assets/img/dragon-blanco-ojos-azules.jpg"
+          alt="Sticker Dragon blanco ojos azules"
+        />
+        <input type="number" id="c2" min="0" max="10" value="0" />
+      </div>
+
+      <div class="sticker">
+        <img
+          src="./assets/img/dragon-negro-ojos-rojos.jpg"
+          alt="Sticker Dragon negro ojos rojos"
+        />
+        <input type="number" id="c3" min="0" max="10" value="0" />
+      </div>
+    </div>
+
+    <p id="resultado">Llevas 0 stickers</p>
+    <button
+      id="verificar"
+      onclick="
+  let n1 = parseInt(document.querySelector('#c1').value) || 0;
+  let n2 = parseInt(document.querySelector('#c2').value) || 0;
+  let n3 = parseInt(document.querySelector('#c3').value) || 0;
+  let total = n1 + n2 + n3;
+
+  if (total <= 10) {
+    document.querySelector('#resultado').innerText = 'Llevas ' + total + ' stickers';
+  } else {
+    document.querySelector('#resultado').innerText = 'Llevas demasiados stickers';
+  }
+"
+    >
+      Verificar
+    </button>
+
+    
+  </body>
+</html>

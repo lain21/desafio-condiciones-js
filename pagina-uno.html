@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 1</title>
+    <!-- Hoja de estilos -->
+     <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <!-- imagen -->
+     <img  id ="foto" src="./assets/img/pokemon.jpg" alt="Pokemon Gengar"
+        onclick="
+        imgID = document.querySelector('#foto')
+        if (imgID.style.border === '2px solid red'){
+            imgID.style.border = 'none'
+        } else{
+            imgID.style.border = '2px solid red'
+        }
+        ">
+</body>
+</html>
